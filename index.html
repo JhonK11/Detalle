@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Para Jhoselyn 💙</title>
+    <meta name="description" content="Un regalo especial con tulipanes y pétalos">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Pacifico&family=Dancing+Script:wght@400;700&family=Satisfy&family=Courgette&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Canvas de estrellas de fondo -->
+    <canvas id="particle-canvas"></canvas>
+    
+    <!-- Contenedor de pétalos cayendo -->
+    <div id="petals-container"></div>
+
+    <!-- Audio de fondo -->
+    <audio id="bg-music" loop>
+        <source src="cancion.mp3" type="audio/mp3">
+    </audio>
+
+    <!-- Pantalla de Bienvenida -->
+    <section class="screen welcome-screen" id="welcomeScreen">
+        <div class="glass-panel intro-panel">
+            <h1 class="main-title">Jhoselyn</h1>
+            <p class="sub-text">Tengo un pequeño regalo digital para ti...</p>
+            <button class="cta-button" onclick="app.start()">Ver Sorpresa ✨</button>
+        </div>
+    </section>
+
+    <!-- Pantalla del Jardín -->
+    <section class="screen garden-screen" id="gardenScreen">
+        <!-- Luna brillante -->
+        <div class="moon-wrapper">
+            <div class="moon"></div>
+        </div>
+
+        <!-- Controles de música y modo día/noche -->
+        <div class="controls-wrapper">
+            <button class="music-toggle" id="musicBtn" onclick="app.toggleMusic()">🎵</button>
+            <button class="mode-toggle" id="modeBtn" onclick="app.toggleMode()">☀️</button>
+        </div>
+
+        <!-- Contenedor de frases flotantes -->
+        <div id="floating-phrases-container"></div>
+
+        <!-- Contenedor de mariposas -->
+        <div id="butterflies-container"></div>
+
+        <!-- Contenedor de luciérnagas -->
+        <div id="fireflies-container"></div>
+
+        <!-- Carta con mensaje -->
+        <div class="card-wrapper">
+            <div class="glass-card">
+                <h2 class="card-header">Para la chica de los tulipanes</h2>
+                <div class="typewriter" id="messageBox"></div>
+                <div class="heart-container">
+                    <div class="heart">💙</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Botón para reiniciar -->
+        <button class="reset-button" id="resetBtn" onclick="app.reset()">Regresar</button>
+
+        <!-- Jardín de tulipanes -->
+        <div class="garden-container" id="gardenContainer"></div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
